@@ -1,0 +1,128 @@
+<!--Code attributions
+    Author:w3schools
+    Title:HTML
+    Date punlished:Copyright 1999-2025
+    Link:https://www.w3schools.com/html/
+    Date accessed:2025/11/07-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       META & PAGE CONFIGURATION
+       Defines character encoding, viewport settings,
+       page title, favicon, and links to the main stylesheet.
+  ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six-Month Course Details</title>
+
+  <!-- Site favicon and main CSS file -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<!-- =========================================
+     BODY CONTENT
+     Data attribute (data-bg="six-month") used for themed backgrounds.
+========================================= -->
+<body data-bg="six-month">
+
+  <!-- =========================================
+       HEADER SECTION
+       Contains logo and primary navigation links.
+  ========================================= -->
+  <header>
+    <!-- Clickable logo linking to the homepage -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Empowering the Nation Logo">
+      </a>
+    </div>
+
+    <!-- Main site navigation menu -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="six-month-courses.html">Six-Month Courses</a>
+      <a href="six-week-courses.html">Six-Week Courses</a>
+      <a href="calculate.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO SECTION
+       Page introduction for course details.
+  ========================================= -->
+  <section class="hero">
+    <div class="inner">
+      <h1>Six-Month Course Details</h1>
+      <p>Modules, outcomes, and what you’ll be able to do after completing.</p>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MAIN CONTENT SECTION
+       Displays the list of detailed course information dynamically.
+  ========================================= -->
+  <div class="container">
+    <!-- This div will be populated by JavaScript with course details -->
+    <div id="sixMonthDetails" class="grid"></div>
+
+    <!-- Navigation link back to the course overview page -->
+    <a class="btn ghost" href="six-month-courses.html">← Back to Six-Month Courses</a>
+  </div>
+
+  <!-- =========================================
+       FOOTER SECTION
+       Contains organization info, quick links, and social media.
+  ========================================= -->
+  <footer>
+    <div class="container">
+      <!-- Organization name and tagline -->
+      <p><strong>Empowering the Nation</strong> • Skills for Life</p>
+
+      <!-- Quick navigation links -->
+      <p>
+        <a href="contact.html">Contact Us</a> |
+        <a href="six-month-courses.html">Six-Month Courses</a> |
+        <a href="six-week-courses.html">Six-Week Courses</a>
+      </p>
+
+      <!-- Social media links -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+          <img src="assets/facebook-icon.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <img src="assets/instagram-icon.png" alt="Instagram">
+        </a>
+        <a href="https://www.twitter.com/" target="_blank" aria-label="X (Twitter)">
+          <img src="assets/x-icon.png" alt="X">
+        </a>
+      </div>
+
+      <!-- Footer copyright -->
+      <p>© <span id="yr"></span> Empowering the Nation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SCRIPTS
+       Handles dynamic rendering and footer date update.
+  ========================================= -->
+
+  <!-- Automatically inserts the current year into the footer -->
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Load site-wide JavaScript utilities and rendering functions -->
+  <script src="JS/script.js"></script>
+
+  <!-- Render detailed six-month course information -->
+  <script>
+    renderCourses('sixMonthDetails', '6 months', true);
+  </script>
+</body>
+</html>

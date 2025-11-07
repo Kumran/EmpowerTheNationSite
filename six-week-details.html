@@ -1,0 +1,129 @@
+<!--Code attributions
+    Author:w3schools
+    Title:HTML
+    Date punlished:Copyright 1999-2025
+    Link:https://www.w3schools.com/html/
+    Date accessed:2025/11/07-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       META & PAGE SETTINGS
+       Define document type, character encoding, 
+       responsive scaling, title, favicon, and stylesheet.
+  ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six-Week Course Details</title>
+
+  <!-- Favicon and main stylesheet -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<!-- =========================================
+     BODY SECTION
+     data-bg used to set six-week specific background.
+========================================= -->
+<body data-bg="six-week">
+
+  <!-- =========================================
+       HEADER SECTION
+       Contains site logo and primary navigation.
+  ========================================= -->
+  <header>
+    <!-- Site logo with link back to home -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Empowering the Nation Logo">
+      </a>
+    </div>
+
+    <!-- Main navigation menu -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="six-month-courses.html">Six-Month Courses</a>
+      <a href="six-week-courses.html">Six-Week Courses</a>
+      <a href="calculate.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO SECTION
+       Introductory banner for the six-week details page.
+  ========================================= -->
+  <section class="hero">
+    <div class="inner">
+      <h1>Six-Week Course Details</h1>
+      <p>Curricula and outcomes for quick-impact learning.</p>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MAIN CONTENT SECTION
+       Displays dynamic course detail cards.
+       Uses renderCourses() from script.js with 'detailed' mode.
+  ========================================= -->
+  <div class="container">
+    <!-- Course details will be dynamically inserted here -->
+    <div id="sixWeekDetails" class="grid"></div>
+
+    <!-- Navigation button back to the six-week course overview -->
+    <a class="btn ghost" href="six-week-courses.html">← Back to Six-Week Courses</a>
+  </div>
+
+  <!-- =========================================
+       FOOTER SECTION
+       Contains site info, social media links, and current year.
+  ========================================= -->
+  <footer>
+    <div class="container">
+      <!-- Brand and tagline -->
+      <p><strong>Empowering the Nation</strong> • Skills for Life</p>
+
+      <!-- Quick navigation links -->
+      <p>
+        <a href="contact.html">Contact Us</a> |
+        <a href="six-month-courses.html">Six-Month Courses</a> |
+        <a href="six-week-courses.html">Six-Week Courses</a>
+      </p>
+
+      <!-- Social media links with icons -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+          <img src="assets/facebook-icon.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <img src="assets/instagram-icon.png" alt="Instagram">
+        </a>
+        <a href="https://www.twitter.com/" target="_blank" aria-label="X (Twitter)">
+          <img src="assets/x-icon.png" alt="X">
+        </a>
+      </div>
+
+      <!-- Dynamic copyright -->
+      <p>© <span id="yr"></span> Empowering the Nation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SCRIPTS SECTION
+       Handles footer year and renders six-week course details.
+  ========================================= -->
+
+  <!-- Insert current year dynamically -->
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Load core script with renderCourses() and utilities -->
+  <script src="JS/script.js"></script>
+
+  <!-- Render six-week course details with full outlines -->
+  <script>
+    renderCourses('sixWeekDetails', '6 weeks', true);
+  </script>
+</body>
+</html>

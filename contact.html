@@ -1,0 +1,169 @@
+<!--Code attributions
+    Author:w3schools
+    Title:HTML
+    Date punlished:Copyright 1999-2025
+    Link:https://www.w3schools.com/html/
+    Date accessed:2025/11/07-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       META & PAGE SETUP
+       Sets up character encoding, responsive design,
+       page title, favicon, and stylesheet.
+  ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact • Empowering the Nation</title>
+
+  <!-- Site favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Global stylesheet -->
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body data-bg="contact">
+  <!-- =========================================
+       HEADER & NAVIGATION BAR
+       Includes logo and navigation links.
+  ========================================= -->
+  <header>
+    <!-- Logo (clickable, returns to homepage) -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Empowering the Nation Logo">
+      </a>
+    </div>
+
+    <!-- Main navigation menu -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="six-month-courses.html">Six-Month Courses</a>
+      <a href="six-week-courses.html">Six-Week Courses</a>
+      <a href="calculate.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO SECTION
+       Provides a short introduction or headline
+       for the contact page.
+  ========================================= -->
+  <section class="hero">
+    <div class="inner">
+      <h1>Contact Us</h1>
+      <p>Questions about courses, schedules, or fees? We’re here to help.</p>
+    </div>
+  </section>
+
+  <!-- =========================================
+       CONTACT FORM & CONTACT DETAILS
+       Two-column grid layout:
+       - Left: form for users to send a message.
+       - Right: organization contact details.
+  ========================================= -->
+  <div class="container grid">
+    <!-- Contact form card -->
+    <div class="card stack">
+      <h2>Send a Message</h2>
+
+      <!-- Simple form — currently just displays an alert on submit -->
+      <form 
+        class="stack" 
+        onsubmit="event.preventDefault(); alert('Thanks! We will contact you soon.');"
+      >
+        <!-- User details inputs -->
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+        </div>
+
+        <!-- Message box -->
+        <textarea rows="5" placeholder="Your message..." required></textarea>
+
+        <!-- Submit button -->
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+
+    <!-- Contact details card -->
+    <div class="card stack">
+      <h2>Our Details</h2>
+      <p><strong>Email:</strong> info@empoweringnation.co.za</p>
+      <p><strong>Phone:</strong> +27 11 123 4567</p>
+      <p><strong>Address:</strong> Johannesburg, South Africa</p>
+
+      <!-- Quick link to calculate page -->
+      <a class="btn ghost" href="calculate.html">Calculate Fees</a>
+    </div>
+  </div>
+
+  <!-- =========================================
+       MAP SECTION
+       Displays embedded Google Maps iframe
+       showing physical location.
+  ========================================= -->
+  <section class="contact-map">
+    <h2>Find Us</h2>
+    <p>Visit our training center or get directions using the map below:</p>
+
+    <!-- Responsive embedded Google Map -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3586.5478439426883!2d31.022778474579533!3d-29.7914448701165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef7079a3b7e7e41%3A0x7b09e4b0e57efbdb!2sVarsity%20College%20Durban%20North!5e0!3m2!1sen!2za!4v1730714036000!5m2!1sen!2za"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FOOTER SECTION
+       Contains navigation, social links, and copyright.
+  ========================================= -->
+  <footer>
+    <div class="container">
+      <!-- Brand statement -->
+      <p><strong>Empowering the Nation</strong> • Skills for Life</p>
+
+      <!-- Quick footer navigation -->
+      <p>
+        <a href="contact.html">Contact Us</a> |
+        <a href="six-month-courses.html">Six-Month Courses</a> |
+        <a href="six-week-courses.html">Six-Week Courses</a>
+      </p>
+
+      <!-- Social media icons -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+          <img src="assets/facebook-icon.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <img src="assets/instagram-icon.png" alt="Instagram">
+        </a>
+        <a href="https://www.twitter.com/" target="_blank" aria-label="X (Twitter)">
+          <img src="assets/x-icon.png" alt="X">
+        </a>
+      </div>
+
+      <!-- Dynamic copyright -->
+      <p>© <span id="yr"></span> Empowering the Nation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SCRIPTS
+       Automatically updates footer year.
+  ========================================= -->
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

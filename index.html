@@ -1,0 +1,134 @@
+<!--Code attributions
+    Author:w3schools
+    Title:HTML
+    Date punlished:Copyright 1999-2025
+    Link:https://www.w3schools.com/html/
+    Date accessed:2025/11/07-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       META & PAGE SETUP
+       Defines character encoding, viewport scaling,
+       page title, favicon, and links to CSS.
+  ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empowering the Nation</title>
+
+  <!-- Site favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Global stylesheet -->
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body data-bg="home">
+  <!-- =========================================
+       HEADER & NAVIGATION
+       Contains site logo and navigation menu.
+  ========================================= -->
+  <header>
+    <!-- Logo section (clickable link back to home page) -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Empowering the Nation Logo">
+      </a>
+    </div>
+
+    <!-- Main navigation links -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="six-month-courses.html">Six-Month Courses</a>
+      <a href="six-week-courses.html">Six-Week Courses</a>
+      <a href="calculate.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO SECTION
+       Prominent introductory area with tagline and CTAs.
+  ========================================= -->
+  <section class="hero">
+    <div class="inner">
+      <h1>Learn Skills. Earn More. Uplift Your Community.</h1>
+      <p>Practical courses over six months and six weeks—affordable, local, and hands-on.</p>
+
+      <!-- Call-to-action buttons linking to course pages -->
+      <div class="stack center">
+        <a class="btn" href="six-month-courses.html">Explore Six-Month Courses</a>
+        <a class="btn ghost" href="six-week-courses.html">Explore Six-Week Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       POPULAR COURSES SECTION
+       Dynamically populated via JS using renderCourses().
+  ========================================= -->
+  <div class="container">
+    <h2>Popular Courses</h2>
+    <div id="popular" class="grid"></div>
+  </div>
+
+  <!-- =========================================
+       FOOTER SECTION
+       Contains navigation links, social media icons,
+       and dynamic copyright.
+  ========================================= -->
+  <footer>
+    <div class="container">
+      <!-- Brand statement -->
+      <p><strong>Empowering the Nation</strong> • Skills for Life</p>
+
+      <!-- Quick navigation links -->
+      <p>
+        <a href="contact.html">Contact Us</a> |
+        <a href="six-month-courses.html">Six-Month Courses</a> |
+        <a href="six-week-courses.html">Six-Week Courses</a>
+      </p>
+
+      <!-- Social media links -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+          <img src="assets/facebook-icon.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <img src="assets/instagram-icon.png" alt="Instagram">
+        </a>
+        <a href="https://www.twitter.com/" target="_blank" aria-label="X (Twitter)">
+          <img src="assets/x-icon.png" alt="X">
+        </a>
+      </div>
+
+      <!-- Footer year auto-updated via JS -->
+      <p>© <span id="yr"></span> Empowering the Nation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SCRIPTS
+       JS logic for dynamic content and utilities.
+  ========================================= -->
+
+  <!-- Script to set footer year -->
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Main JavaScript functions (renderCourses, etc.) -->
+  <script src="JS/script.js"></script>
+
+  <!-- Homepage-specific logic -->
+  <script>
+    // Populate "Popular Courses" grid with a selection of available courses.
+    // The function renderCourses() is defined in JS/script.js.
+    renderCourses('popular', null, false);
+
+    // Ensure footer year is updated (safety redundancy).
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

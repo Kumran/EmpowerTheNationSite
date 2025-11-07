@@ -1,0 +1,133 @@
+<!--Code attributions
+    Author:w3schools
+    Title:HTML
+    Date punlished:Copyright 1999-2025
+    Link:https://www.w3schools.com/html/
+    Date accessed:2025/11/07-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =========================================
+       META & PAGE SETTINGS
+       Sets up character encoding, viewport for responsive design,
+       page title, favicon, and external stylesheet.
+  ========================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six-Week Courses</title>
+
+  <!-- Favicon and main CSS stylesheet -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<!-- =========================================
+     BODY SECTION
+     data-bg attribute used for dynamic background styling (six-week theme).
+========================================= -->
+<body data-bg="six-week">
+
+  <!-- =========================================
+       HEADER SECTION
+       Contains site logo and navigation menu.
+  ========================================= -->
+  <header>
+    <!-- Logo linking back to homepage -->
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Empowering the Nation Logo">
+      </a>
+    </div>
+
+    <!-- Navigation bar linking to major site pages -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="six-month-courses.html">Six-Month Courses</a>
+      <a href="six-week-courses.html">Six-Week Courses</a>
+      <a href="calculate.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO SECTION
+       Page introduction banner for six-week courses.
+  ========================================= -->
+  <section class="hero">
+    <div class="inner">
+      <h1>Six-Week Courses</h1>
+      <p>Fast, focused learning to level up quickly.</p>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MAIN CONTENT
+       Displays dynamic course cards and navigation buttons.
+  ========================================= -->
+  <div class="container">
+    <!-- Dynamic course cards will be inserted here using JS -->
+    <div id="sixWeekCourses" class="grid"></div>
+
+    <!-- Link to a page containing detailed course outlines -->
+    <div class="center" style="margin:22px 0">
+      <a class="btn" href="six-week-details.html">View Detailed Outlines</a>
+    </div>
+
+    <!-- Back navigation to the homepage -->
+    <a class="btn ghost" href="index.html">← Back to Home</a>
+  </div>
+
+  <!-- =========================================
+       FOOTER SECTION
+       Contains site info, quick links, and social icons.
+  ========================================= -->
+  <footer>
+    <div class="container">
+      <!-- Brand name and tagline -->
+      <p><strong>Empowering the Nation</strong> • Skills for Life</p>
+
+      <!-- Quick access links to related pages -->
+      <p>
+        <a href="contact.html">Contact Us</a> |
+        <a href="six-month-courses.html">Six-Month Courses</a> |
+        <a href="six-week-courses.html">Six-Week Courses</a>
+      </p>
+
+      <!-- Social media links with icons -->
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+          <img src="assets/facebook-icon.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <img src="assets/instagram-icon.png" alt="Instagram">
+        </a>
+        <a href="https://www.twitter.com/" target="_blank" aria-label="X (Twitter)">
+          <img src="assets/x-icon.png" alt="X">
+        </a>
+      </div>
+
+      <!-- Footer copyright -->
+      <p>© <span id="yr"></span> Empowering the Nation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SCRIPTS
+       Handles dynamic year display and course rendering.
+  ========================================= -->
+
+  <!-- Automatically insert current year into footer -->
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Load main JavaScript file with renderCourses() function -->
+  <script src="JS/script.js"></script>
+
+  <!-- Render all 6-week course cards into #sixWeekCourses -->
+  <script>
+    renderCourses('sixWeekCourses', '6 weeks', false);
+  </script>
+</body>
+</html>
